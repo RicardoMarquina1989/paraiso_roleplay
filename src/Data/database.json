@@ -1,0 +1,98 @@
+{
+  "news": [
+    {
+      "title": "New drug lab system added in Idlewood.",
+      "summary": "We've added a new drug lab system in Idlewood. Make sure to read all the changes.",
+      "body": "We've added a brand new drug lab system in Idlewood!\n\nYou can now set up and operate your own drug lab, hire trusted members and manage supply routes across the city. Rival gangs can raid labs, so choose your location carefully and keep it protected.\n\nHighlights:\n• New drug lab interior in Idlewood\n• Production, packaging and distribution mechanics\n• Police raids and gang robberies\n• New illegal job opportunities for criminals\n\nReport bugs to staff. Full changelog available on our Discord.",
+      "category": "Update",
+      "hoursAgo": 2,
+      "image": "pack://application:,,,/Assets/Images/news-druglab.png"
+    },
+    {
+      "title": "Server maintenance completed.",
+      "summary": "The server was successfully updated and is now running smoother than ever.",
+      "body": "Tonight's scheduled maintenance is complete.\n\nWe upgraded the server hardware and optimized the gamemode for better performance during peak hours. You should notice less lag and faster loading times.\n\nThanks for your patience — see you in Paraiso!",
+      "category": "Maintenance",
+      "hoursAgo": 26,
+      "image": null
+    },
+    {
+      "title": "New vehicles added to the dealership.",
+      "summary": "Check out the latest vehicles now available in our in-game dealership.",
+      "body": "The dealership just received a fresh shipment!\n\nNew rides are waiting for you, from budget-friendly starters to premium sports cars. Visit the dealership downtown to test and buy.\n\nPrices and stock are balanced for the current economy — first come, first served.",
+      "category": "Update",
+      "hoursAgo": 74,
+      "image": null
+    },
+    {
+      "title": "Double XP event this weekend!",
+      "summary": "Join us this weekend for double XP on all jobs and activities.",
+      "body": "It's event time!\n\nFrom Friday 18:00 to Sunday midnight, all jobs and activities pay DOUBLE XP. Perfect chance to level up your character and unlock new perks.\n\nGather your friends and make the most of it. Good luck!",
+      "category": "Event",
+      "hoursAgo": 170,
+      "image": null
+    }
+  ],
+  "announcements": [
+    {
+      "title": "Update 1.2.0",
+      "subtitle": "Some more awesome features.",
+      "hoursAgo": 96,
+      "icon": "\uE7B8"
+    },
+    {
+      "title": "Holiday Event 2026",
+      "subtitle": "Coming December 2026.",
+      "hoursAgo": 168,
+      "icon": "\uE787"
+    },
+    {
+      "title": "Rules Update",
+      "subtitle": "New rules have been added.",
+      "hoursAgo": 336,
+      "icon": "\uE82D"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I install SA:MP?",
+      "answer": "Download the SA:MP client from sa-mp.mp and install it into your GTA San Andreas folder. After that, the launcher will detect it automatically and the LAUNCH button will take you straight into the server."
+    },
+    {
+      "question": "How do I join the server?",
+      "answer": "Enter your username on the Home page and press LAUNCH. The launcher starts GTA San Andreas with SA:MP and connects you directly to Paraiso Roleplay — no manual IP needed."
+    },
+    {
+      "question": "I can't connect to the server.",
+      "answer": "First check the server status on the Home page. If the server is ONLINE, verify your game files in Settings, make sure your firewall isn't blocking samp.exe, and try again. Still stuck? Open a ticket or ask on Discord."
+    },
+    {
+      "question": "How do I report a player?",
+      "answer": "Use /report in game with a short description, or open a ticket on our forums with evidence (screenshots or video). Staff will review it as soon as possible."
+    },
+    {
+      "question": "Where can I find the rules?",
+      "answer": "The full server rules are published on our website. You can open them anytime from the Quick Links on the Home page. Read them before playing — 'I didn't know' is not an excuse!"
+    },
+    {
+      "question": "How do I get support?",
+      "answer": "Send a ticket with the form on this page, join our Discord support channel, or post in the help section of our forums. Average response time is under 24 hours."
+    },
+    {
+      "question": "My game crashes, what should I do?",
+      "answer": "Run 'Verify Game Files' in Settings to repair broken files. Make sure you're using a clean GTA San Andreas 1.0 installation without conflicting mods. If crashes continue, send us your crash report via a ticket."
+    },
+    {
+      "question": "How do I change my password?",
+      "answer": "Your account password can be changed in game with /changepass, or through the UCP once it launches. Never share your password with anyone — staff will never ask for it."
+    }
+  ],
+  "recentPlayers": [
+    { "name": "Morty Marquis", "avatar": "pack://application:,,,/Assets/Images/avatars/av1.png" },
+    { "name": "Drizzy Castillo", "avatar": "pack://application:,,,/Assets/Images/avatars/av2.png" },
+    { "name": "Javier Martinez", "avatar": "pack://application:,,,/Assets/Images/avatars/av3.png" },
+    { "name": "Lamar Johnson", "avatar": "pack://application:,,,/Assets/Images/avatars/av4.png" },
+    { "name": "Enzo Moretti", "avatar": "pack://application:,,,/Assets/Images/avatars/av5.png" }
+  ],
+  "pingSeed": [ 40, 43, 39, 45, 41, 38, 44, 40, 46, 42, 39, 43, 41, 45, 40, 42, 38, 44, 41, 42 ]
+}

@@ -1,0 +1,18 @@
+<UserControl x:Class="ParaisoLauncher.Views.HomeView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Placeholder — the Home feature is developed on the 'home' branch. -->
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="&#xE80F;" FontFamily="Segoe MDL2 Assets" FontSize="34"
+                       HorizontalAlignment="Center" Foreground="{StaticResource Brush.TextMuted}" />
+            <TextBlock Text="HOME" FontSize="16" FontWeight="Bold" Margin="0,12,0,4"
+                       HorizontalAlignment="Center" Foreground="{StaticResource Brush.TextSecondary}" />
+            <TextBlock Text="This page is developed on the 'home' feature branch."
+                       FontSize="12" HorizontalAlignment="Center"
+                       Foreground="{StaticResource Brush.TextMuted}" />
+        </StackPanel>
+    </Grid>
+</UserControl>
