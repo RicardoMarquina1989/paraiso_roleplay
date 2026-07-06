@@ -63,7 +63,7 @@
                                 <TextBlock Text="&#xE774;" FontFamily="Segoe MDL2 Assets" FontSize="14" />
                             </Button>
                             <Button Style="{StaticResource SocialButton}" Margin="0,0,10,0"
-                                    ToolTip="Forums">
+                                    Command="{Binding OpenForumsCommand}" ToolTip="Forums">
                                 <TextBlock Text="&#xE8BD;" FontFamily="Segoe MDL2 Assets" FontSize="14" />
                             </Button>
                             <Button Style="{StaticResource SocialButton}"
@@ -95,8 +95,8 @@
                                 <TextBlock Text="NEWS" Margin="14,0,0,0" VerticalAlignment="Center" />
                             </StackPanel>
                         </Button>
-                        <!-- Wired to the forums link on the 'forums' feature branch -->
-                        <Button Style="{StaticResource NavButton}">
+                        <Button Style="{StaticResource NavButton}"
+                                Command="{Binding OpenForumsCommand}" ToolTip="Opens in your browser">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE8F2;" FontFamily="Segoe MDL2 Assets" FontSize="16"
                                            VerticalAlignment="Center" />

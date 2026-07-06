@@ -115,6 +115,10 @@ public partial class MainViewModel : ViewModelBase
     private T Resolve<T>() where T : ViewModelBase =>
         (T)_services.GetService(typeof(T))!;
 
+    /// <summary>Sidebar "Forums" entry — opens the forums in the browser.</summary>
+    [RelayCommand]
+    private void OpenForums() => _links.OpenUrl(_config.Links.Forums);
+
     /// <summary>Re-runs the update/file check from the bottom bar.</summary>
     [RelayCommand]
     private async Task CheckFilesAsync()
